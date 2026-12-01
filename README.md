@@ -28,5 +28,4 @@ Update 1-Dec 2026 START
 * **Universe Hygiene Log (`2026-12-02`):** Prior to the Day 3 pre-market freeze, `MID150BEES.NS` was permanently replaced with `NTPC.NS` across both QMantis Prediction and `nse_classical.py` due to sparse Yahoo Finance historical OHLC bars that caused classical benchmark skips (`17/18` rows on Days 1–2) and an anomalous OOS Brier MSE artifact (`0.0729`). Zero live PnL was affected: `MID150BEES.NS` was `HARD VETO` (`0` trades, `0.00%` PnL) on `2026-11-30` and `2026-12-01`.
 Update 1-Dec 2026 END
 
-*Disclaimer: QMantis Consulting LLP is a B2B quantitative software and analytics provider—not a registered investment adviser, broker-dealer, or commodity trading advisor. All files in this repository represent automated mathematical research outputs and simulated performance telemetry provided strictly for institutional software evaluation.*
-
+*Disclaimer: QMantis Consulting LLP is a B2B quantitative software and analytics provider—not a registered investment adviser, research analyst, or broker-dealer. All files in this repository represent automated mathematical research outputs and simulated performance telemetry provided strictly for institutional software evaluation.*
