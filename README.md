@@ -23,6 +23,10 @@ This repository serves as an append-only, Git-timestamped forward-testing ledger
 * Offline Classical Benchmark Suite: Standard L2 Logistic Regression (`C=1.0`, ungated & fair-gated), Strongly Regularized Logistic Regression (`C=0.05`, fair-gated), Shallow Gradient Boosting (`max_depth=2`, ungated & fair-gated), Causal 2-State Gaussian HMM (forward-only filtering), Trailing 1Y 80th-Percentile ATR Volatility Brake, and Naive Historical Base-Rate / Brier Skill Score (BSS).
 
 ---
+Update 1-Dec 2026 START
+* **Universe (18 NSE Tickers):** `RELIANCE.NS`, `HDFCBANK.NS`, `ICICIBANK.NS`, `INFY.NS`, `TCS.NS`, `SBIN.NS`, `BHARTIARTL.NS`, `LT.NS`, `ITC.NS`, `AXISBANK.NS`, `BAJFINANCE.NS`, `M&M.NS`, `SUNPHARMA.NS`, `NIFTYBEES.NS`, `BANKBEES.NS`, `NTPC.NS`, `GOLDBEES.NS`, `TATASTEEL.NS`.
+* **Universe Hygiene Log (`2026-12-02`):** Prior to the Day 3 pre-market freeze, `MID150BEES.NS` was permanently replaced with `NTPC.NS` across both QMantis Prediction and `nse_classical.py` due to sparse Yahoo Finance historical OHLC bars that caused classical benchmark skips (`17/18` rows on Days 1–2) and an anomalous OOS Brier MSE artifact (`0.0729`). Zero live PnL was affected: `MID150BEES.NS` was `HARD VETO` (`0` trades, `0.00%` PnL) on `2026-11-30` and `2026-12-01`.
+Update 1-Dec 2026 END
 
 *Disclaimer: QMantis Consulting LLP is a B2B quantitative software and analytics provider—not a registered investment adviser, broker-dealer, or commodity trading advisor. All files in this repository represent automated mathematical research outputs and simulated performance telemetry provided strictly for institutional software evaluation.*
 
