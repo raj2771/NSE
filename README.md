@@ -10,7 +10,7 @@ This repository serves as an append-only, Git-timestamped forward-testing ledger
    * `NSE_Classical_Benchmark_YYYY-MM-DD.csv` — Point-in-time pre-market classical ML, Causal 2-State HMM, volatility-percentile, and naive base-rate baselines.
    * The Git commit timestamp verifies that all model states, regime gates, and signals were generated strictly using `t-1` settled daily OHLC data.
 
-2. **Post-Close Validation Commit (After 4:15 PM ET Settlement)**:
+2. **Post-Close Validation Commit (After 4:00 PM IST Settlement)**:
    * `YYYY-MM-DD_nse_frozen_validated.csv` — Appends official session Open/High/Low/Close bars, intraday range, volatility surprise ratio, stop-loss triggers, and net PnL against that morning's frozen predictions.
    * (Optional) Updated `NSE_Classical_Benchmark_YYYY-MM-DD.csv` with settled post-close benchmark PnL columns populated.
 
