@@ -1,0 +1,44 @@
+QMANTIS DAILY PRE-MARKET OVERLAY | 2026-12-10 | nse_frozen
+Window: 1Y Walk-Forward (193 IS / 47 OOS) | Step 1 Veto: OOS MSE >= 0.25 | Step 2 Gate: 54.0% (P_Up >= 0.54 LONG / <= 0.46 SHORT)
+
+============================================================================
+  [!] MACRO KILL-SWITCH ACTIVE -- SYSTEMIC REGIME DECOHERENCE ALERT
+  Universe Hard Veto Ratio: 13/18 (72.2% > 50.0% Threshold)
+  Desk Advisory: Cross-asset geometry is stressed. Book-level risk brake
+  takes precedence over single-ticker signals (Macro Override -> CASH).
+============================================================================
+
+QUICK BUCKET SUMMARY:
+  - PASS + LONG (1):           NTPC.NS
+  - PASS + SHORT (3):          INFY.NS, BHARTIARTL.NS, ITC.NS
+  - PASS + CASH LOW CONF (1): SUNPHARMA.NS
+  - HARD VETO (13):            RELIANCE.NS, HDFCBANK.NS, ICICIBANK.NS, TCS.NS, SBIN.NS, LT.NS, AXISBANK.NS, BAJFINANCE.NS, M&M.NS, NIFTYBEES.NS, BANKBEES.NS, GOLDBEES.NS, TATASTEEL.NS
+
+QUANT ORTHOGONALITY CHECK (OOS MSE vs. Trailing 5-Day Volatility, Strict t-1):
+  - Cross-Sectional Spearman Corr: rho(OOS_MSE, ATR_5d%) = -0.05 | rho(OOS_MSE, RV_5d) = +0.09 (Median ATR_5d = 1.83%)
+  - Quiet Vetoes (HARD VETO w/ ATR_5d < Median): HDFCBANK.NS, ICICIBANK.NS, SBIN.NS, LT.NS, NIFTYBEES.NS, BANKBEES.NS, GOLDBEES.NS
+  - High-Vol Passes (PASS w/ ATR_5d >= Median):  INFY.NS, BHARTIARTL.NS, NTPC.NS
+
+TICKER-BY-TICKER 2-STEP TABLE:
+Ticker   OOS_MSE  ATR5d%   RV5d% Step1_Gate   P(UP)  DirConf Macro_Adj_Action         Vol_Ortho                 
+------------------------------------------------------------------------------------------------------------------
+RELIANCE.NS   0.2524   2.01%    9.4% HARD VETO     N/A     N/A   CASH (HARD VETO)         ALIGNED                   
+HDFCBANK.NS   0.2543   1.77%    7.8% HARD VETO     N/A     N/A   CASH (HARD VETO)         ORTHOGONAL (Quiet Veto)   
+ICICIBANK.NS   0.2964   1.79%   12.9% HARD VETO     N/A     N/A   CASH (HARD VETO)         ORTHOGONAL (Quiet Veto)   
+INFY.NS   0.2480   3.20%   27.4% PASS        0.3951   60.49% CASH (MACRO KILL-SWITCH) ORTHOGONAL (High-Vol Pass)
+TCS.NS    0.2821   3.11%   32.9% HARD VETO     N/A     N/A   CASH (HARD VETO)         ALIGNED                   
+SBIN.NS   0.2506   1.82%   16.9% HARD VETO     N/A     N/A   CASH (HARD VETO)         ORTHOGONAL (Quiet Veto)   
+BHARTIARTL.NS   0.2427   1.96%    8.3% PASS        0.3513   64.87% CASH (MACRO KILL-SWITCH) ORTHOGONAL (High-Vol Pass)
+LT.NS     0.2514   1.42%   10.1% HARD VETO     N/A     N/A   CASH (HARD VETO)         ORTHOGONAL (Quiet Veto)   
+ITC.NS    0.2471   1.67%   17.2% PASS        0.3549   64.51% CASH (MACRO KILL-SWITCH) ALIGNED                   
+AXISBANK.NS   0.2786   2.29%   25.8% HARD VETO     N/A     N/A   CASH (HARD VETO)         ALIGNED                   
+BAJFINANCE.NS   0.2617   2.84%   32.0% HARD VETO     N/A     N/A   CASH (HARD VETO)         ALIGNED                   
+M&M.NS    0.2623   2.16%   13.6% HARD VETO     N/A     N/A   CASH (HARD VETO)         ALIGNED                   
+SUNPHARMA.NS   0.2496   1.82%   21.4% PASS        0.4994   50.06% CASH (LOW CONF)          ALIGNED                   
+NIFTYBEES.NS   0.2815   1.20%    3.9% HARD VETO     N/A     N/A   CASH (HARD VETO)         ORTHOGONAL (Quiet Veto)   
+BANKBEES.NS   0.2573   1.63%   15.6% HARD VETO     N/A     N/A   CASH (HARD VETO)         ORTHOGONAL (Quiet Veto)   
+NTPC.NS   0.2482   2.09%   26.4% PASS        0.5702   57.02% CASH (MACRO KILL-SWITCH) ORTHOGONAL (High-Vol Pass)
+GOLDBEES.NS   0.2788   1.75%   28.2% HARD VETO     N/A     N/A   CASH (HARD VETO)         ORTHOGONAL (Quiet Veto)   
+TATASTEEL.NS   0.2759   1.83%   17.6% HARD VETO     N/A     N/A   CASH (HARD VETO)         ALIGNED                   
+
+Note: P(UP) < 0.46 triggers SHORT; DirConf shows directional confidence (1 - P(UP) for SHORT, P(UP) for LONG). RV5d% and ATR5d% use strictly t-1 closes.
